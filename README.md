@@ -20,3 +20,7 @@ Flashing replaces the installed firmware. Back up the whole 16 MB flash first:
 ```sh
 esptool.py --chip esp32c3 read_flash 0x0 0x1000000 x4-backup.bin
 ```
+
+## License
+
+[MIT](LICENSE)
